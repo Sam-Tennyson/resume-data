@@ -1,0 +1,64 @@
+{
+    "home": {
+      "greeting": "Hello, It's me",
+      "name": "Saurabh Shukla",
+      "description": "Experienced Full-Stack Developer with a strong focus on modern web and mobile technologies including React, React Native, Next.js, Vue 3, and Expo.",
+      "imageUrl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/1728634022660-removebg-preview%20(2).png"
+    },
+    "about": {
+      "description": "I'm a versatile developer with a passion for creating user-friendly websites and applications. My expertise spans both frontend and full-stack development."
+    },
+    "skills": [
+      { "name": "HTML", "icon": "html" },
+      { "name": "CSS", "icon": "css" },
+      { "name": "JavaScript", "icon": "javascript" },
+      { "name": "React", "icon": "react" },
+      { "name": "Next.js", "icon": "nextjs" },
+      { "name": "Node.js", "icon": "nodejs" },
+      { "name": "TypeScript", "icon": "typescript" },
+      { "name": "MongoDB", "icon": "mongodb" },
+      { "name": "Tailwind CSS", "icon": "tailwind" },
+      { "name": "Expo", "icon": "expo" },
+      { "name": "Nuxt 3", "icon": "nuxt" },
+      { "name": "Git", "icon": "git" },
+      { "name": "GitHub", "icon": "github" }
+    ],
+    "projects": [
+      {
+        "title": "Zapcash",
+        "description": "Digital personal loan platform for quick and secure loans.",
+        "imageUrl": "",
+        "link": "https://zapcash.in/"
+      },
+      {
+        "title": "EauctionDekho",
+        "description": "Online auction platform.",
+        "imageUrl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/eauctiondekhoappicon.png",
+        "link": "https://www.eauctiondekho.com/"
+      },
+      {
+        "title": "Easy Budget Tracker",
+        "description": "Budget tracking application built with React, Node.js and MongoDB.",
+        "imageUrl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/Budget-page.png",
+        "link": "https://easy-budget-tracker.netlify.app/landing-page"
+      },
+      {
+        "title": "Snake Game",
+        "description": "Classic JavaScript snake game.",
+        "imageUrl": "https://ik.imagekit.io/3ryqde2vp/SoftwareHelperNews/Facebook%20post%20-%205.png",
+        "link": "https://snake-game-self.vercel.app/"
+      },
+      {
+        "title": "Shopping Website",
+        "description": "React eCommerce platform with Razorpay integration.",
+        "imageUrl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/shopping-website.png",
+        "link": "https://best-shopping-website.netlify.app/"
+      },
+      {
+        "title": "Gossip Chat",
+        "description": "Real-time chat platform built with React and Firebase.",
+        "imageUrl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/prof_chat.png",
+        "link": "https://gossip-chats.netlify.app/login"
+      }
+    ]
+  }
