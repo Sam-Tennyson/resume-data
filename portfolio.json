@@ -69,14 +69,14 @@
   "projects": [
       {
           "projecttitle": "Zapcash",
-          "projectimageurl": "",
+          "projectimageurl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/WhatsApp%20Image%202026-07-05%20at%2020.15.05.jpeg",
           "projectdesc": "ZapCash is a digital personal loan platform that allows users to apply for quick and secure loans through a simple online process. The application provides a smooth onboarding journey where users can verify their mobile number, submit personal and employment details, complete bank verification, view eligible loan offers, and finish KYC verification digitally.",
           "projectlink": "https://zapcash.in/"
       },
       {
           "projecttitle": "EauctionDekho",
           "projectimageurl": "https://ik.imagekit.io/3ryqde2vp/My%20Portfolio/eauctiondekhoappicon.png",
-          "projectdesc": "",
+          "projectdesc": "eAuctionDekho is an Indian online platform that helps users discover and track bank auction properties, including residential, commercial, and land properties listed by banks and financial institutions across India. It simplifies the process of finding and participating in bank property auctions.",
           "projectlink": "https://www.eauctiondekho.com/"
       },
       {
